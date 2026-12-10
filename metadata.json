@@ -1,0 +1,8 @@
+{
+  "name": "Remix URP Mobile C# Architect",
+  "description": "Môi trường thiết kế, kiểm định và tối ưu mã nguồn C# Unity 3D chuyên sâu cho thiết bị di động (Android/iOS) theo chuẩn Universal Render Pipeline (URP) kèm chú thích tiếng Việt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

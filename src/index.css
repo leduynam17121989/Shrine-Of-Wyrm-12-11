@@ -1,0 +1,349 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #05070c;
+    color: #fef3c7;
+  }
+
+  code, pre, kbd, samp {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* ==========================================================================
+   EAST ASIAN DARK FANTASY (KỲ ẢO ĐEN TỐI Á ĐÔNG) UI CRAFT SYSTEM
+   Carved obsidian lacquer, hammered antique brass, cinnabar seals & jade aura
+   ========================================================================== */
+
+.eadf-display {
+  font-family: var(--font-sans);
+  letter-spacing: 0.015em;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.88);
+}
+
+.eadf-panel {
+  position: relative;
+  border-radius: 14px;
+  border: 1px solid rgba(234, 179, 8, 0.52);
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(120, 53, 15, 0.14) 0%, transparent 58%),
+    linear-gradient(180deg, rgba(11, 14, 24, 0.92) 0%, rgba(5, 7, 13, 0.96) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(254, 240, 138, 0.28),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.92),
+    inset 0 0 0 1px rgba(245, 158, 11, 0.14),
+    0 20px 46px rgba(0, 0, 0, 0.88);
+}
+
+.eadf-hud {
+  border-radius: 11px;
+  border: 1px solid rgba(234, 179, 8, 0.48);
+  background:
+    linear-gradient(180deg, rgba(13, 17, 28, 0.9) 0%, rgba(5, 7, 13, 0.94) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(253, 224, 71, 0.22),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.88),
+    0 8px 20px rgba(0, 0, 0, 0.78);
+}
+
+.eadf-card {
+  border-radius: 11px;
+  border: 1px solid rgba(217, 155, 67, 0.38);
+  background:
+    linear-gradient(180deg, rgba(12, 16, 26, 0.92) 0%, rgba(5, 7, 13, 0.96) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(251, 191, 36, 0.14),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.88),
+    0 4px 14px rgba(0, 0, 0, 0.7);
+}
+
+/* Carved Dark Obsidian Lacquer + Brass Trim Button (Default Interactive) */
+.eadf-btn {
+  position: relative;
+  border-radius: 9px;
+  border: 1px solid rgba(217, 155, 67, 0.48);
+  background:
+    linear-gradient(180deg, rgba(31, 37, 54, 0.96) 0%, rgba(14, 17, 26, 0.98) 55%, rgba(7, 9, 15, 0.99) 100%);
+  color: #f5ebd6;
+  box-shadow:
+    inset 0 1px 0 rgba(253, 224, 71, 0.24),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.88),
+    0 4px 12px rgba(0, 0, 0, 0.72);
+  transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.16s, filter 0.16s, box-shadow 0.16s;
+}
+.eadf-btn:hover:not(:disabled) {
+  border-color: rgba(251, 191, 36, 0.88);
+  filter: brightness(1.12);
+  box-shadow:
+    inset 0 1px 0 rgba(254, 240, 138, 0.35),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.88),
+    0 0 14px rgba(217, 119, 6, 0.35);
+}
+.eadf-btn:active:not(:disabled) {
+  transform: translateY(1px) scale(0.97);
+}
+.eadf-btn:disabled {
+  border-color: rgba(71, 85, 105, 0.38);
+  background: linear-gradient(180deg, rgba(16, 19, 27, 0.9) 0%, rgba(8, 10, 15, 0.95) 100%);
+  color: rgba(148, 163, 184, 0.6);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+/* Imperial Gold / Brass Seal Button */
+.eadf-btn-gold {
+  position: relative;
+  border-radius: 9px;
+  border: 1px solid rgba(254, 240, 138, 0.85);
+  background:
+    linear-gradient(180deg, #f59e0b 0%, #b45309 55%, #713f12 100%);
+  color: #120b02;
+  text-shadow: 0 1px 0 rgba(254, 240, 138, 0.45);
+  box-shadow:
+    inset 0 1px 0 rgba(254, 249, 195, 0.65),
+    inset 0 -2px 0 rgba(69, 26, 3, 0.85),
+    0 6px 18px rgba(180, 83, 9, 0.45);
+  transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1), filter 0.16s, box-shadow 0.16s;
+}
+.eadf-btn-gold:hover:not(:disabled) {
+  filter: brightness(1.1);
+  box-shadow:
+    inset 0 1px 0 rgba(254, 249, 195, 0.8),
+    inset 0 -2px 0 rgba(69, 26, 3, 0.85),
+    0 0 20px rgba(245, 158, 11, 0.55);
+}
+.eadf-btn-gold:active:not(:disabled) {
+  transform: translateY(1px) scale(0.98);
+}
+
+/* Bloodmoon Cinnabar Seal Button */
+.eadf-btn-crimson {
+  position: relative;
+  border-radius: 9px;
+  border: 1px solid rgba(251, 113, 133, 0.72);
+  background:
+    linear-gradient(180deg, #be123c 0%, #881337 58%, #4c0519 100%);
+  color: #fff1f2;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+  box-shadow:
+    inset 0 1px 0 rgba(253, 164, 175, 0.4),
+    inset 0 -2px 0 rgba(44, 4, 16, 0.9),
+    0 6px 16px rgba(136, 19, 55, 0.48);
+  transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1), filter 0.16s, box-shadow 0.16s;
+}
+.eadf-btn-crimson:hover:not(:disabled) {
+  filter: brightness(1.14);
+  box-shadow:
+    inset 0 1px 0 rgba(254, 205, 211, 0.5),
+    0 0 18px rgba(225, 29, 72, 0.55);
+}
+.eadf-btn-crimson:active:not(:disabled) {
+  transform: translateY(1px) scale(0.97);
+}
+
+/* Sacred Nephrite Jade Button */
+.eadf-btn-jade {
+  position: relative;
+  border-radius: 9px;
+  border: 1px solid rgba(52, 211, 153, 0.68);
+  background:
+    linear-gradient(180deg, #047857 0%, #064e3b 60%, #022c22 100%);
+  color: #ecfdf5;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+  box-shadow:
+    inset 0 1px 0 rgba(110, 231, 183, 0.38),
+    inset 0 -2px 0 rgba(2, 44, 34, 0.95),
+    0 6px 16px rgba(6, 78, 59, 0.45);
+  transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1), filter 0.16s, box-shadow 0.16s;
+}
+.eadf-btn-jade:hover:not(:disabled) {
+  filter: brightness(1.14);
+  box-shadow:
+    inset 0 1px 0 rgba(167, 243, 208, 0.5),
+    0 0 18px rgba(16, 185, 129, 0.45);
+}
+.eadf-btn-jade:active:not(:disabled) {
+  transform: translateY(1px) scale(0.97);
+}
+
+/* Spirit Indigo / Arcane Seal Button */
+.eadf-btn-azure {
+  position: relative;
+  border-radius: 9px;
+  border: 1px solid rgba(56, 189, 248, 0.68);
+  background:
+    linear-gradient(180deg, #0369a1 0%, #0c4a6e 58%, #082f49 100%);
+  color: #e0f2fe;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+  box-shadow:
+    inset 0 1px 0 rgba(125, 211, 252, 0.38),
+    inset 0 -2px 0 rgba(7, 35, 56, 0.92),
+    0 5px 15px rgba(3, 105, 161, 0.38);
+  transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1), filter 0.16s;
+}
+.eadf-btn-azure:hover:not(:disabled) {
+  filter: brightness(1.15);
+}
+.eadf-btn-azure:active:not(:disabled) {
+  transform: translateY(1px) scale(0.97);
+}
+
+/* Curse Amethyst / Wyrm Ult Seal Button */
+.eadf-btn-violet {
+  position: relative;
+  border-radius: 9px;
+  border: 1px solid rgba(192, 132, 252, 0.72);
+  background:
+    linear-gradient(180deg, #7e22ce 0%, #581c87 60%, #3b0764 100%);
+  color: #faf5ff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+  box-shadow:
+    inset 0 1px 0 rgba(233, 213, 255, 0.42),
+    inset 0 -2px 0 rgba(36, 5, 62, 0.92),
+    0 6px 18px rgba(107, 33, 168, 0.5);
+  transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1), filter 0.16s;
+}
+.eadf-btn-violet:hover:not(:disabled) {
+  filter: brightness(1.15);
+}
+.eadf-btn-violet:active:not(:disabled) {
+  transform: translateY(1px) scale(0.97);
+}
+
+/* Carved Bronze & Obsidian Select / Input */
+.eadf-select {
+  border-radius: 8px;
+  border: 1px solid rgba(217, 155, 67, 0.45);
+  background: linear-gradient(180deg, #101521 0%, #07090f 100%);
+  color: #fde68a;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.85);
+}
+.eadf-select:focus {
+  outline: none;
+  border-color: rgba(251, 191, 36, 0.9);
+}
+
+/* Embossed Gauge Track */
+.eadf-meter-track {
+  overflow: hidden;
+  border-radius: 4px;
+  border: 1px solid rgba(180, 130, 62, 0.32);
+  background: linear-gradient(180deg, #05070c 0%, #0f141f 100%);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+/* Carved Feng-Shui Brass Compass Joystick */
+.eadf-joy {
+  border-radius: 9999px;
+  border: 2px solid rgba(217, 155, 67, 0.55);
+  background:
+    radial-gradient(circle at 50% 42%, rgba(28, 34, 52, 0.92) 0%, rgba(7, 9, 15, 0.96) 74%);
+  box-shadow:
+    inset 0 0 14px rgba(0, 0, 0, 0.92),
+    inset 0 1px 0 rgba(253, 224, 71, 0.28),
+    0 6px 20px rgba(0, 0, 0, 0.85);
+}
+
+@keyframes eadf-ripple {
+  0% {
+    transform: scale(0.55);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+@keyframes eadf-lunge {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  55% {
+    transform: translateX(-16px) scale(1.06);
+  }
+}
+
+@keyframes eadf-sweep {
+  0% {
+    transform: translateY(14px);
+    opacity: 0.72;
+  }
+  50% {
+    transform: translateY(-6px);
+    opacity: 0.96;
+  }
+  100% {
+    transform: translateY(14px);
+    opacity: 0.72;
+  }
+}
+
+@keyframes eadf-slash {
+  0%, 100% {
+    transform: scale(0.92);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+
+@keyframes eadf-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.eadf-anim-ripple {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: eadf-ripple 1.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.eadf-anim-lunge {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: eadf-lunge 1.5s ease-in-out infinite;
+}
+
+.eadf-anim-sweep {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: eadf-sweep 2s ease-in-out infinite;
+}
+
+.eadf-anim-slash {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: eadf-slash 1.2s ease-in-out infinite;
+}
+
+.eadf-anim-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: eadf-spin-slow 12s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eadf-anim-ripple,
+  .eadf-anim-lunge,
+  .eadf-anim-sweep,
+  .eadf-anim-slash,
+  .eadf-anim-spin {
+    animation: none;
+  }
+}
+
